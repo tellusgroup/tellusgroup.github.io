@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tellus Group Software</title>
+<meta name="description" content="Tellus Group builds eleven engineering programs for ground, structures, particles and water, and TellusHive, the multi-agent system that orchestrates them. An AI agent builds each model through Model Context Protocol tools, and the engineer checks the same model in the window.">
+<meta property="og:title" content="Tellus Group Software">
+<meta property="og:description" content="Eleven engineering programs an agent can drive and an engineer can check.">
+<meta property="og:image" content="img/og.jpg">
+<meta name="theme-color" content="#101214">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500;112,700;125,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#programs">Skip to the programs</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/mark.png" alt="" width="28" height="28">Tellus Group</a>
+    <nav class="nav" aria-label="Sections">
+      <a class="nav-wide" href="#together">Together</a>
+      <a href="#programs">Programs</a>
+      <a class="nav-wide" href="#method">Method</a>
+      <a class="nav-wide" href="#evidence">Evidence</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-copy">
+    <p class="mono">Tellus Group Software · AI Research Group, KMUTT</p>
+    <h1><span>Built by agents.</span> <span><em>Checked</em> by engineers.</span></h1>
+    <p class="lead">Eleven programs for ground, structures, particles and water that work as one suite. An agent builds each model through Model Context Protocol tools and passes it from one program to the next, and the engineer opens the same project to check every layer, load and result.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#programs">See the programs
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+      <a class="btn" href="#together">How they work together</a>
+    </div>
+  </div>
+  <div class="stage">
+    <canvas id="section" role="img" aria-label="Animated sketch of a soil section: layers are drawn, a triangular mesh covers them, an embankment is placed in two lifts and the ground settles beneath it."></canvas>
+    <div class="stage-bar">
+      <p class="mono stage-read" aria-live="off"><b id="stage-name">Settled</b> <span id="stage-info"></span></p>
+      <p class="mono">Sketch drawn in your browser, not a computed result</p>
+      <button class="btn" id="replay" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+        Replay
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-label="The group in three figures">
+  <div class="block-grid">
+    <div class="block-cell block-lead">
+      <span class="mono">Programs</span>
+      <span class="num">11</span>
+      <p>Four for ground, four for particles and water, three for structures and buildings. Each has its own site, manual and paper.</p>
+    </div>
+    <div class="block-cell">
+      <span class="mono">Agent tools</span>
+      <span class="num">424</span>
+      <p>MCP tools in total, the sum of the counts each program publishes (20 to 102 per program).</p>
+    </div>
+    <div class="block-cell">
+      <span class="mono">Suite</span>
+      <span class="num">1</span>
+      <p>All of them speak the same protocol, so models and results move between programs, by hand or through the TellusHive agents.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec together" id="together">
+  <div class="wrap">
+    <div class="tg">
+      <div class="tg-main rv">
+        <p class="mono">One suite</p>
+        <h2>Programs that work together</h2>
+        <p class="tg-lead">Each program exposes its whole workflow as MCP tools with engineering units, so a result from one becomes the input of the next without a file converter. An engineer can link two programs by hand, or let one agent carry the model across several of them.</p>
+        <ul class="links">
+          <li>
+            <span class="pair">Aedifex + Pondus</span>
+            <span>The building is modelled in Aedifex and analysed in Pondus over MCP, and the ACI 318 reinforcement returns to the model as rebar.</span>
+          </li>
+          <li>
+            <span class="pair">Tellus 2D + Tellus3D</span>
+            <span>Both share the soil models and the project-file approach, so a section can grow into a three-dimensional analysis with the same parameters.</span>
+          </li>
+          <li>
+            <span class="pair">Ground + structure</span>
+            <span>The geotechnical programs give settlement, stability and site response, and the structural programs take the design from there to members, drawings and IFC.</span>
+          </li>
+        </ul>
+      </div>
+      <aside class="tg-hive rv" id="hive">
+        <img src="img/tellushive-app.jpg" alt="TellusHive window: the team of agents, a pile design conversation and the pile section drawing" width="1200" height="736" loading="lazy">
+        <p class="mono">TellusHive · the orchestrator</p>
+        <p>TellusHive puts a team of nine agents over the suite. You ask a coordinator once, and it sends each part to the specialist that drives the right program, then a checker recomputes the result before the report is written.</p>
+        <a class="btn" href="https://tellushive.github.io/">TellusHive site
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="programs">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>Eleven programs and their orchestrator</h2>
+      <p>Each row opens the program's own site, where the downloads, manual and paper are kept. The tool count is the number of MCP tools that site states, and the last entry says how you can get the program today.</p>
+    </div>
+
+    <div class="ledger">
+      <div class="ledger-rows">
+
+        <div class="ledger-group rv">
+          <h3><span>Ground</span><span>01 to 04</span></h3>
+          <ol>
+            <li>
+              <a class="row" href="https://tellusfem.github.io/" data-key="tellus2d">
+                <span class="no">01</span><span class="name">Tellus 2D</span>
+                <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                <span class="what">Plane-strain finite elements for soil, with staged construction, coupled consolidation, steady flow and strength reduction.</span>
+                <span class="meta"><span class="tools">33 MCP tools</span><span>Free academic edition, 0.1.4</span></span>
+              </a>
+              <figure class="row-shot"><img src="img/tellus2d.jpg" alt="Tellus 2D window with a slope model, displacement contours and the agent panel" width="1280" height="800" loading="lazy"></figure>
+            </li>
+            <li>
+              <a class="row" href="https://tellusfem.github.io/" data-key="tellus3d">
+                <span class="no">02</span><span class="name">Tellus3D</span>
+                <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                <span class="what">Three-dimensional finite elements for soil, with a GPU solver for fine meshes, tunnels and deep excavations.</span>
+                <span class="meta"><span class="tools">30 MCP tools</span><span>Licence key or trial</span></span>
+              </a>
+              <figure class="row-shot"><img src="img/tellus3d.jpg" alt="Tellus3D tunnel model cut open to show displacement contours" width="1280" height="800" loading="lazy"></figure>
+            </li>
+            <li>
+              <a class="row" href="https://telluslem.github.io/" data-key="telluslem">
+                <span class="no">03</span><span class="name">TellusLEM</span>
+                <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                <span class="what">Limit equilibrium slope stability by ten methods of slices, with slip-surface searches and sections cut from 3D terrain.</span>
+                <span class="meta"><span class="tools">29 MCP tools</span><span>Freeware, v0.1.0</span></span>
+              </a>
+              <figure class="row-shot"><img src="img/telluslem.jpg" alt="TellusLEM terrain view with factor of safety along cut sections" width="1280" height="800" loading="lazy"></figure>
+            </li>
+            <li>
+              <a class="row" href="https://motus-app.github.io/" data-key="motus">
+                <span class="no">04</span><span class="name">Motus</span>
+                <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                <span class="what">One-dimensional seismic site response with equivalent-linear and nonlinear effective-stress solvers.</span>
+                <span class="meta"><span class="tools">26 MCP tools</span><span>Free, MIT or Apache-2.0</span></span>
+              </a>
+              <figure class="row-shot"><img src="img/motus.jpg" alt="Motus response spectra at the surface and at depth" width="1280" height="800" loading="lazy"></figure>
+            </li>
+          </ol>
+        </div>
+
+        <div class="ledger-group rv">
+          <h3><span>Particles and water</span><span>05 to 08</span></h3>
+          <ol>
+            <li>
+              <a class="row" href="https://granumdem.github.io/" data-key="granum">
+                <span class="no">05</span><span class="name">Granum</span>
+                <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                <span class="what">Discrete elements for soil on CPU, CUDA and wgpu engines, with compressible clay aggregates and staged field models.</span>
+                <span class="meta"><span class="tools">33 MCP tools</span><span>Education edition</span></span>
+              </a>
+              <figure class="row-shot"><img src="img/granum.jpg" alt="Granum triaxial specimen coloured by displacement, with the stress curve below" width="1280" height="800" loading="lazy"></figure>
+            </li>
+            <li>
+              <a class="row" href="https://granumfl.github.io/" data-key="granumfl">
+                <span class="no">06</span><span class="name">GranumFL</span>
+                <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                <span class="what">Discrete element grains coupled with SPH water on one CUDA GPU, for debris flows laid out on real terrain.</span>
+                <span class="meta"><span class="tools">20 MCP tools</span><span>Education edition</span></span>
+              </a>
+              <figure class="row-shot"><img src="img/granumfl.jpg" alt="GranumFL debris flow of grains and water on a terrain model" width="1280" height="800" loading="lazy"></figure>
+            </li>
+            <li>
+              <a class="row" href="https://telluspm.github.io/" data-key="telluspm">
+                <span class="no">07</span><span class="name">TellusPM</span>
+                <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                <span class="what">Material point method for large deformation, from a footing to a whole hillside, in 2D or 3D on CPU or GPU.</span>
+                <span class="meta"><span class="tools">28 MCP tools</span><span>MIT licence</span></span>
+              </a>
+              <figure class="row-shot"><img src="img/telluspm.jpg" alt="TellusPM hillside run with displaced material points on the terrain" width="1280" height="800" loading="lazy"></figure>
+            </li>
+            <li>
+              <a class="row" href="https://flumenflow.github.io/" data-key="flumen">
+                <span class="no">08</span><span class="name">Flumen</span>
+                <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                <span class="what">Flood hydrodynamics: 2D shallow water with rain on grid, 1D-2D rivers, 3D sigma layers and non-hydrostatic waves.</span>
+                <span class="meta"><span class="tools">43 MCP tools</span><span>MIT source, builds on the way</span></span>
+              </a>
+              <figure class="row-shot"><img src="img/flumen.jpg" alt="Flumen output view with water depth around a block of buildings and a gauge history" width="1280" height="800" loading="lazy"></figure>
+            </li>
+          </ol>
+        </div>
+
+        <div class="ledger-group rv">
+          <h3><span>Structures and buildings</span><span>09 to 11</span></h3>
+          <ol>
+            <li>
+              <a class="row" href="https://strpondus.github.io/" data-key="pondus">
+                <span class="no">09</span><span class="name">Pondus</span>
+                <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                <span class="what">Frames, slabs and shear walls with earthquake and pushover analysis, designed to ACI 318-19, AISC 360-16 and Eurocode 3.</span>
+                <span class="meta"><span class="tools">46 MCP tools</span><span>Open source, AGPL-3.0</span></span>
+              </a>
+              <figure class="row-shot"><img src="img/pondus.jpg" alt="Pondus model of a tall tower built by an agent" width="1280" height="800" loading="lazy"></figure>
+            </li>
+            <li>
+              <a class="row" href="https://continuaxfem.github.io/" data-key="continuax">
+                <span class="no">10</span><span class="name">ContinuaX</span>
+                <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                <span class="what">General 3D structural finite elements, with Claude Code and Codex in the window and CPU and CUDA solvers.</span>
+                <span class="meta"><span class="tools">34 MCP tools</span><span>30-day trial</span></span>
+              </a>
+              <figure class="row-shot"><img src="img/continuax.jpg" alt="ContinuaX window with a chedi model and an agent terminal in the drawer" width="1280" height="800" loading="lazy"></figure>
+            </li>
+            <li>
+              <a class="row" href="https://aedifex-bim.github.io/" data-key="aedifex">
+                <span class="no">11</span><span class="name">Aedifex</span>
+                <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                <span class="what">A BIM modeller an agent can drive: plans, 3D and schedules, reinforcement designed in Pondus, .rvt in and IFC4 out.</span>
+                <span class="meta"><span class="tools">102 MCP tools</span><span>Freeware</span></span>
+              </a>
+              <figure class="row-shot"><img src="img/aedifex.jpg" alt="Aedifex 3D view of a frame with its reinforcement placed" width="1280" height="800" loading="lazy"></figure>
+            </li>
+          </ol>
+        </div>
+
+        <div class="ledger-group rv">
+          <h3><span>Orchestration</span><span>12</span></h3>
+          <ol>
+            <li>
+              <a class="row" href="https://tellushive.github.io/" data-key="tellushive">
+                <span class="no">12</span><span class="name">TellusHive</span>
+                <svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                <span class="what">A multi-agent system for civil engineering design: a coordinator hands the work to specialists that calculate to your standards, check each other and drive the programs above over MCP.</span>
+                <span class="meta"><span class="tools">9 agents</span><span>Open source, MIT, developer preview</span></span>
+              </a>
+              <figure class="row-shot"><img src="img/tellushive.jpg" alt="TellusHive design office: the team list, the coordinator delegating a pile design to the geotechnical analyst, and the pile section drawing" width="1280" height="800" loading="lazy"></figure>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <aside class="preview" aria-hidden="true">
+        <div class="preview-frame" id="preview-frame"></div>
+        <p class="mono preview-cap"><b id="preview-name">Tellus 2D</b><span id="preview-no">01 / 12</span></p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="method">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>The agent models, the engineer keeps the judgement</h2>
+      <p>Every program starts an MCP server from its own binary, so Claude Code, Codex or the built-in chat reaches the solver with no plugin in between. The agent reports only the numbers the tools return, and the project file stays open for inspection.</p>
+    </div>
+    <ol class="steps">
+      <li class="step rv">
+        <span class="mono">Step 1 · Ask</span>
+        <h3>Describe the problem in a sentence</h3>
+        <p>State the soil profile, the structure and what you need to know, in the units you already use. The request can be typed in the app or sent from any MCP client.</p>
+      </li>
+      <li class="step rv">
+        <span class="mono">Step 2 · Build</span>
+        <h3>The agent calls typed tools</h3>
+        <p>Each edit is one tool call on the open project, and each is an undoable step. The solver runs on the CPU or on a CUDA GPU, local or rented, depending on the program.</p>
+      </li>
+      <li class="step rv">
+        <span class="mono">Step 3 · Check</span>
+        <h3>You inspect the same model</h3>
+        <p>Open the layers, the mesh, the stages and the contours in the window, change what you disagree with and run it again. The report lists the assumptions and limits beside the results.</p>
+      </li>
+    </ol>
+
+    <div class="trace rv">
+      <div class="trace-head">
+        <span class="mono">Order of a Tellus 2D session</span>
+        <span class="mono">Tool names from its MCP server, arguments omitted</span>
+      </div>
+      <ol>
+        <li><span class="who">Engineer</span><span class="say">A request in plain words: the layers, the fill, the stages and the result that matters.</span></li>
+        <li><span class="who">Agent</span><span class="call">new_project</span></li>
+        <li><span class="who">Agent</span><span class="call">set_soil_layers</span></li>
+        <li><span class="who">Agent</span><span class="call">add_soil_material</span></li>
+        <li><span class="who">Agent</span><span class="call">add_phase</span></li>
+        <li><span class="who">Agent</span><span class="call">calculate</span></li>
+        <li><span class="who">Agent</span><span class="call">get_results</span></li>
+        <li><span class="who">Agent</span><span class="call">write_report</span></li>
+        <li><span class="who">Engineer</span><span class="note">Opens the project file, checks parameters and stages, edits and recalculates.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="evidence">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>Checked against published results, misses included</h2>
+      <p>Each program reports its verification on its own site and in a paper, with inputs and run times. The figures below are quoted from those pages, so follow the link in each row of the index for the full tables.</p>
+    </div>
+    <div class="ev">
+      <div class="ev-lead rv">
+        <span class="mono">Pondus against SAP2000 and ETABS</span>
+        <span class="big">177<small> of 199</small></span>
+        <p>Pondus rebuilds 199 verification problems of SAP2000 and ETABS, and 177 of them agree within 0.5 %. A second set of 470 comparisons with textbooks and code examples gives 430 within 0.5 %.</p>
+        <div class="ev-miss">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg>
+            A miss, as reported
+          </h3>
+          <p>Tellus 2D predicts failure of the Muar trial embankment at a fill height of 4.07 to 4.33 m, whereas the field embankment reached 5.5 m. The Tellus site lists this result as early, next to the cases that agree.</p>
+        </div>
+      </div>
+      <div class="rv">
+        <div class="tbl-scroll" tabindex="0" role="region" aria-label="Verification figures by program">
+          <table class="tbl">
+            <caption class="mono">Selected checks, as stated by each program</caption>
+            <thead><tr><th scope="col">Program</th><th scope="col">Check</th><th scope="col">Result</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Tellus 2D</th><td>Verification tests in the 2D solver</td><td class="res">82, all passing</td></tr>
+              <tr><th scope="row">Tellus 2D</th><td>Sukhumvit 21 m excavation, maximum wall deflection</td><td class="res">40.7 mm against 36 mm (+13 %)</td></tr>
+              <tr><th scope="row">TellusLEM</th><td>34 benchmark case files against Slide2</td><td class="res">0.65 % mean difference</td></tr>
+              <tr><th scope="row">ContinuaX</th><td>NAFEMS LE1, stress at point D</td><td class="res">92.94 MPa against 92.7 MPa (+0.26 %)</td></tr>
+              <tr><th scope="row">Granum</th><td>Chung and Ooi impact tests, Hertz solutions</td><td class="res">within 0.1 %</td></tr>
+              <tr><th scope="row">Flumen</th><td>Verification tests on the CPU and CUDA engines</td><td class="res">21, passing on both</td></tr>
+              <tr><th scope="row">Motus</th><td>Automated verification tests</td><td class="res">37</td></tr>
+              <tr><th scope="row">TellusPM</th><td>Verification and calibration runs on one RTX 4090</td><td class="res">about 120</td></tr>
+              <tr><th scope="row">TellusHive</th><td>54 GeoTechBench items, agents briefed with the matching standards passages</td><td class="res">35 solved against 26 without (p = 0.022)</td></tr>
+              <tr><th scope="row">TellusHive</th><td>33 items drawn at random, same briefing</td><td class="res">31 against 31, no gain</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="src">A numerical result from any of these programs still needs review by a qualified engineer. The papers are on Zenodo, for example <a href="https://zenodo.org/records/23550829">Tellus 2D</a>, <a href="https://zenodo.org/records/23858571">GranumFL</a> and <a href="https://zenodo.org/records/23918670">Flumen</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2>Licence keys, trials and questions</h2>
+      <p>One address reaches the group for every program. Say which program you use and what you are modelling, so the reply can be specific.</p>
+    </div>
+    <a class="mail rv" href="mailto:tellusfem@gmail.com">tellusfem@gmail.com</a>
+    <p class="rv">Downloads, manuals and licence terms are on each program's own site. Start from the <a class="inline" href="#programs">index</a> above.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div>
+        <h3>Tellus Group Software</h3>
+        <p>Agentic engineering programs from the AI Research Group, Department of Civil Engineering, King Mongkut's University of Technology Thonburi.</p>
+      </div>
+      <div>
+        <h3>Ground and particles</h3>
+        <ul>
+          <li><a href="https://tellusfem.github.io/">Tellus 2D</a></li>
+          <li><a href="https://tellusfem.github.io/">Tellus3D</a></li>
+          <li><a href="https://telluslem.github.io/">TellusLEM</a></li>
+          <li><a href="https://motus-app.github.io/">Motus</a></li>
+          <li><a href="https://granumdem.github.io/">Granum</a></li>
+          <li><a href="https://granumfl.github.io/">GranumFL</a></li>
+          <li><a href="https://telluspm.github.io/">TellusPM</a></li>
+          <li><a href="https://flumenflow.github.io/">Flumen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Structures and orchestration</h3>
+        <ul>
+          <li><a href="https://strpondus.github.io/">Pondus</a></li>
+          <li><a href="https://continuaxfem.github.io/">ContinuaX</a></li>
+          <li><a href="https://aedifex-bim.github.io/">Aedifex</a></li>
+          <li><a href="https://tellushive.github.io/">TellusHive</a></li>
+          <li><a href="mailto:tellusfem@gmail.com">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <p class="mega" aria-hidden="true">Tellus Group</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
